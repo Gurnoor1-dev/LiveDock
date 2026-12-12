@@ -1,20 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Backgrounds */
+  --bg-void: #05070f;
+  --bg-base: #080c1f;
+  --bg-elevated: #0d1430;
+  --bg-elevated-2: #121b3f;
+
+  /* Glass surfaces (for use on dark backgrounds) */
+  --glass-fill: rgba(255, 255, 255, 0.055);
+  --glass-fill-hover: rgba(255, 255, 255, 0.09);
+  --glass-border: rgba(255, 255, 255, 0.12);
+  --glass-border-strong: rgba(255, 255, 255, 0.2);
+
+  /* Brand accents */
+  --accent: #2f6fed;
+  --accent-light: #6aa1ff;
+  --accent-dark: #1b2a6b;
+  --accent-gradient: linear-gradient(135deg, #2f6fed 0%, #1b2a6b 100%);
+  --gold: #d4af37;
+  --gold-light: #e8c766;
+  --burgundy: #8e1b3c;
+
+  /* Status */
+  --success: #22c55e;
+  --danger: #ef4444;
+  --warning: #f59e0b;
+  --info: #38bdf8;
+
+  /* Text (on dark) */
+  --text-on-dark: #f5f7fb;
+  --text-on-dark-soft: rgba(245, 247, 251, 0.75);
+  --text-on-dark-muted: rgba(245, 247, 251, 0.5);
+
+  /* Text (on light cards) */
+  --text-strong: #1a2035;
+  --text-body: #4b5268;
+  --text-mute: #767e94;
+
+  /* Radii */
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 16px;
+  --r-xl: 22px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 10px rgba(5, 8, 20, 0.25);
+  --shadow-md: 0 10px 30px rgba(5, 8, 20, 0.35);
+  --shadow-lg: 0 20px 60px rgba(5, 8, 20, 0.5);
+  --shadow-glow: 0 8px 24px rgba(47, 111, 237, 0.35);
+  --shadow-glow-gold: 0 8px 24px rgba(212, 175, 55, 0.3);
+
+  /* Fonts */
+  --font-heading: 'Sora', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
+  font-family: var(--font-body);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: var(--text-on-dark);
   min-height: 100vh;
+  background:
+    radial-gradient(1200px 600px at 12% -10%, rgba(47, 111, 237, 0.18), transparent 60%),
+    radial-gradient(900px 500px at 110% 10%, rgba(212, 175, 55, 0.08), transparent 55%),
+    linear-gradient(180deg, var(--bg-void) 0%, var(--bg-base) 45%, var(--bg-elevated) 100%);
+  background-attachment: fixed;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+a {
+  color: var(--accent-light);
 }
 
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
+}
+
+::selection {
+  background: rgba(47, 111, 237, 0.35);
+  color: #fff;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-base);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 999px;
+  border: 2px solid var(--bg-base);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-light);
+  outline-offset: 2px;
 }

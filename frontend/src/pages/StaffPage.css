@@ -36,6 +36,7 @@
 }
 
 .staff-title {
+  font-family: var(--font-heading);
   font-size: clamp(2rem, 4vw, 2.75rem);
   font-weight: 800;
   color: #fff;
@@ -109,13 +110,14 @@
   width: 56px;
   height: 56px;
   margin: 0 auto 1rem;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: var(--accent-gradient);
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
   color: #fff;
   font-size: 1.5rem;
+  box-shadow: 0 6px 16px rgba(47, 111, 237, 0.35);
 }
 
 .staff-card-name {

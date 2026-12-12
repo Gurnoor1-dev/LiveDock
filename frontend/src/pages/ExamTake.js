@@ -119,7 +119,7 @@ const ExamTake = () => {
             display: 'flex',
             alignItems: 'center',
             gap: '0.5rem',
-            background: timeLeft < 5 ? '#dc3545' : '#667eea',
+            background: timeLeft < 5 ? '#dc3545' : '#2F6FED',
             color: 'white',
             padding: '0.5rem 1rem',
             borderRadius: '8px',
@@ -136,7 +136,7 @@ const ExamTake = () => {
             style={{
               width: `${((currentQuestionIndex + 1) / exam.questions.length) * 100}%`,
               height: '100%',
-              background: '#667eea',
+              background: '#2F6FED',
               transition: 'width 0.3s ease'
             }}
           />
@@ -165,12 +165,12 @@ const ExamTake = () => {
                     display: 'flex',
                     alignItems: 'center',
                     padding: '1rem',
-                    background: answers[currentQuestionIndex] === oIdx ? '#667eea' : 'white',
+                    background: answers[currentQuestionIndex] === oIdx ? '#2F6FED' : 'white',
                     color: answers[currentQuestionIndex] === oIdx ? 'white' : '#333',
                     borderRadius: '8px',
                     cursor: 'pointer',
                     border: '2px solid',
-                    borderColor: answers[currentQuestionIndex] === oIdx ? '#667eea' : '#e0e0e0',
+                    borderColor: answers[currentQuestionIndex] === oIdx ? '#2F6FED' : '#e0e0e0',
                     transition: 'all 0.2s ease'
                   }}
                 >

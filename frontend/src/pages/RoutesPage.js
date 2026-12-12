@@ -259,12 +259,12 @@ const RoutesPage = () => {
               <div key={route._id} className="card" style={{ marginBottom: 0 }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'start', marginBottom: '1rem' }}>
                   <div>
-                    <h3 style={{ color: '#667eea', marginBottom: '0.5rem' }}>
+                    <h3 style={{ color: '#2F6FED', marginBottom: '0.5rem' }}>
                       {route.flightNumber}
                     </h3>
                     {route.codeshare && (
                       <span style={{
-                        background: '#667eea',
+                        background: '#2F6FED',
                         color: 'white',
                         padding: '0.25rem 0.75rem',
                         borderRadius: '12px',

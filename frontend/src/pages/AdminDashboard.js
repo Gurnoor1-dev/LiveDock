@@ -405,7 +405,7 @@ const AdminDashboard = () => {
       {activeTab === 'overview' && stats && (
         <div className="stats-grid">
           <div className="stat-card">
-            <div className="stat-icon" style={{ background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)' }}>
+            <div className="stat-icon" style={{ background: 'linear-gradient(135deg, #2F6FED 0%, #1B2A6B 100%)' }}>
               <FiUsers />
             </div>
             <div className="stat-content">
@@ -474,7 +474,7 @@ const AdminDashboard = () => {
             <YAxis />
             <Tooltip />
             <Legend />
-            <Bar dataKey="value" fill="#667eea" />
+            <Bar dataKey="value" fill="#2F6FED" />
           </BarChart>
         </ResponsiveContainer>
       </div>

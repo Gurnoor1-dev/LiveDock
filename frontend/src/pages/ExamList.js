@@ -61,7 +61,7 @@ const ExamList = () => {
               const attempt = getAttemptForExam(exam._id);
               return (
                 <div key={exam._id} className="card" style={{ marginBottom: 0 }}>
-                  <h3 style={{ color: '#667eea', marginBottom: '0.5rem' }}>{exam.title}</h3>
+                  <h3 style={{ color: '#2F6FED', marginBottom: '0.5rem' }}>{exam.title}</h3>
                   <p style={{ color: '#666', marginBottom: '1rem' }}>{exam.description}</p>
 
                   <div style={{ display: 'flex', gap: '2rem', marginBottom: '1rem', color: '#666' }}>

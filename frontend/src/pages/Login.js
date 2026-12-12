@@ -64,7 +64,7 @@ const Login = () => {
               placeholder="Enter your password"
             />
             <p style={{ marginTop: '0.5rem', fontSize: '0.9rem' }}>
-              <Link to="/forgot-password" style={{ color: '#667eea', textDecoration: 'none' }}>Forgot password?</Link>
+              <Link to="/forgot-password" style={{ color: '#2F6FED', textDecoration: 'none' }}>Forgot password?</Link>
             </p>
           </div>
 
