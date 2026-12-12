@@ -262,7 +262,7 @@ const LiveTracking = () => {
               attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
             />
             {routePolyline.length > 1 && (
-              <Polyline positions={routePolyline} pathOptions={{ color: '#667eea', weight: 3, opacity: 0.8 }} />
+              <Polyline positions={routePolyline} pathOptions={{ color: '#2F6FED', weight: 3, opacity: 0.8 }} />
             )}
             {flights.map((flight, idx) => {
               if (flight.latitude && flight.longitude) {
@@ -444,11 +444,11 @@ const LiveTracking = () => {
                       background: 'white',
                       padding: '1rem',
                       borderRadius: '8px',
-                      border: selectedFlightId === flight.flightId ? '2px solid #667eea' : '1px solid #e0e0e0',
+                      border: selectedFlightId === flight.flightId ? '2px solid #2F6FED' : '1px solid #e0e0e0',
                       cursor: 'pointer'
                     }}
                   >
-                    <div style={{ fontWeight: 'bold', color: '#667eea', marginBottom: '0.5rem' }}>
+                    <div style={{ fontWeight: 'bold', color: '#2F6FED', marginBottom: '0.5rem' }}>
                       {flight.callsign}
                     </div>
                     <div style={{ fontSize: '0.9rem', color: '#666' }}>

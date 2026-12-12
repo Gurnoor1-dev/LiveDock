@@ -147,12 +147,12 @@ const InfiniteFlightAPI = () => {
                 className="card"
                 style={{
                   marginBottom: 0,
-                  border: selectedSession?.id === s.id ? '2px solid #667eea' : '1px solid #e0e0e0',
+                  border: selectedSession?.id === s.id ? '2px solid #2F6FED' : '1px solid #e0e0e0',
                   cursor: 'pointer',
                 }}
                 onClick={() => setSelectedSession(s)}
               >
-                <h3 style={{ color: '#667eea', marginBottom: '0.25rem' }}>{s.name}</h3>
+                <h3 style={{ color: '#2F6FED', marginBottom: '0.25rem' }}>{s.name}</h3>
                 <div style={{ color: '#666', fontSize: '0.9rem' }}>
                   <div>Users: {s.userCount}/{s.maxUsers}</div>
                   <div>World: {s.worldType}</div>
@@ -179,12 +179,12 @@ const InfiniteFlightAPI = () => {
                     className="card"
                     style={{
                       marginBottom: 0,
-                      border: selectedFlight?.flightId === f.flightId ? '2px solid #667eea' : '1px solid #e0e0e0',
+                      border: selectedFlight?.flightId === f.flightId ? '2px solid #2F6FED' : '1px solid #e0e0e0',
                       cursor: 'pointer',
                     }}
                     onClick={() => loadFlightDetails(f)}
                   >
-                    <h3 style={{ color: '#667eea', marginBottom: '0.25rem' }}>{f.callsign || '(no callsign)'}</h3>
+                    <h3 style={{ color: '#2F6FED', marginBottom: '0.25rem' }}>{f.callsign || '(no callsign)'}</h3>
                     <div style={{ color: '#666', fontSize: '0.9rem' }}>
                       <div>Pilot: {f.username || '—'}</div>
                       <div>Alt: {Math.round(f.altitude)} ft</div>

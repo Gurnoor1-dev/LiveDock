@@ -91,7 +91,7 @@ const Dashboard = () => {
 
         <div className="stats-grid">
           <div className="stat-card">
-            <div className="stat-icon" style={{ background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)' }}>
+            <div className="stat-icon" style={{ background: 'linear-gradient(135deg, #2F6FED 0%, #1B2A6B 100%)' }}>
               <FiTrendingUp />
             </div>
             <div className="stat-content">
